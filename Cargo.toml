@@ -1,0 +1,17 @@
+[package]
+name = "nonce-gap-tracker"
+version = "0.1.0"
+edition = "2021"
+authors = ["Ethan W."]
+license = "MIT"
+description = "Track sequential account nonces from a JSONL log and flag gaps."
+
+[dependencies]
+
+[lib]
+name = "nonces"
+path = "src/lib.rs"
+
+[[bin]]
+name = "nonces"
+path = "src/main.rs"
